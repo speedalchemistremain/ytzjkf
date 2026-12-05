@@ -1,0 +1,12 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Major crypto pairs (Yahoo)
+BTC-USD
+ETH-USD
+SOL-USD
+BNB-USD
+XRP-USD
+ADA-USD
+DOGE-USD
+AVAX-USD
+LINK-USD
+DOT-USD

@@ -1,0 +1,32 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Large US stocks and ETFs (Yahoo symbols)
+AAPL
+MSFT
+NVDA
+AMZN
+GOOGL
+META
+TSLA
+AVGO
+BRK-B
+JPM
+V
+MA
+LLY
+UNH
+XOM
+JNJ
+PG
+HD
+COST
+NFLX
+AMD
+CRM
+ADBE
+ORCL
+KO
+PEP
+MRK
+ABBV
+WMT
+BAC
